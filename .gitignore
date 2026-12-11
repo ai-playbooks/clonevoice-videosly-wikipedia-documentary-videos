@@ -1,0 +1,21 @@
+# Generated per video (pictures, plan copies, credits, contact sheets)
+output/
+
+# Voice samples and renders
+*.mp3
+*.wav
+*.mp4
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

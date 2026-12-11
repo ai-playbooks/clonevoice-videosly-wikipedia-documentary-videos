@@ -1,0 +1,105 @@
+{
+  "slug": "great-stink-1858",
+  "title": "The Great Stink of 1858",
+  "aspectRatio": "16:9",
+  "language": "en",
+  "voice": {
+    "choice": "system",
+    "value": "<voice value from videosly_find_options>",
+    "name": "<voice name>"
+  },
+  "captions": true,
+  "music": "none",
+  "targetSeconds": 40,
+  "segments": [
+    {
+      "passage": 1,
+      "narration": "In June and July 1858, heat baked London. As the Thames fell, raw sewage lay exposed along its banks and the smell spread through the city.",
+      "pictures": [
+        {
+          "n": 1,
+          "route": "card",
+          "card": {
+            "type": "date",
+            "text": "JUNE–JULY 1858",
+            "sub": "London, England"
+          },
+          "file": "pics/01_date.png",
+          "cue": "June"
+        },
+        {
+          "n": 2,
+          "route": "videosly",
+          "caption": "A low, muddy riverbank under a haze of summer heat, oily ripples catching the sunlight, muted brown and ochre palette, no text",
+          "cue": "sewage"
+        }
+      ]
+    },
+    {
+      "passage": 2,
+      "narration": "Inside Parliament, staff soaked the riverside curtains in chloride of lime. The smell still got through. Punch drew Death rowing on the river, and lawmakers let the city’s board borrow three million pounds for new sewers.",
+      "pictures": [
+        {
+          "n": 3,
+          "route": "videosly",
+          "caption": "Close-up of damp Victorian velvet drapes against a sunlit window, dusty golden air, empty room, no text",
+          "cue": "Parliament"
+        },
+        {
+          "n": 4,
+          "route": "wikipedia",
+          "query": "Great Stink 1858 Punch How Dirty Old Father Thames was Whitewashed",
+          "pick": "File:How Dirty Old Father Thames was Whitewashed.JPG",
+          "file": "pics/04_father_thames.jpg",
+          "credit": "Punch magazine, Public domain, via Wikimedia Commons",
+          "cue": "chloride"
+        },
+        {
+          "n": 5,
+          "route": "wikipedia",
+          "query": "The silent highwayman Punch 1858",
+          "pick": "File:The silent highwayman.jpg",
+          "file": "pics/05_silent_highwayman.jpg",
+          "credit": "Punch Magazine, Public domain, via Wikimedia Commons",
+          "cue": "Death"
+        }
+      ]
+    },
+    {
+      "passage": 3,
+      "narration": "Engineer Joseph Bazalgette built intercepting sewers to carry waste downstream. Part of the system ran beneath the new Victoria Embankment.",
+      "pictures": [
+        {
+          "n": 6,
+          "route": "card",
+          "card": {
+            "type": "name",
+            "name": "Joseph Bazalgette",
+            "role": "Chief Engineer, Metropolitan Board of Works",
+            "years": "1819–1891"
+          },
+          "file": "pics/06_bazalgette.png",
+          "cue": "Joseph"
+        },
+        {
+          "n": 7,
+          "route": "wikipedia",
+          "query": "Joseph Bazalgette Lock Whitfield portrait",
+          "pick": "File:Joseph Bazalgette by Lock & Whitfield.jpg",
+          "file": "pics/07_bazalgette_portrait.jpg",
+          "credit": "Lock & Whitfield / Adam Cuerden, Public domain, via Wikimedia Commons",
+          "cue": "Bazalgette"
+        },
+        {
+          "n": 8,
+          "route": "wikipedia",
+          "query": "Bazalgette London sewer network map",
+          "pick": "File:Bazellgette Sewer Network EN.svg",
+          "file": "pics/08_sewer_network.jpg",
+          "credit": "Philg88; Attribution: Wikimedia Foundation (www.wikimedia.org), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Bazellgette_Sewer_Network_EN.svg; rasterised, resized and padded for video",
+          "cue": "Embankment"
+        }
+      ]
+    }
+  ]
+}
