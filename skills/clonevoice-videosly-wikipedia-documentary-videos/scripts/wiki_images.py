@@ -249,7 +249,9 @@ def search(session, query, limit, any_licence):
     continuation = {}
     while len(results) < limit:
         response = api(
-            session, COMMONS, generator="search", gsrnamespace=6, gsrsearch=query,
+            session, COMMONS, generator="search", gsrnamespace=6,
+            # Only still images: book scans (DjVu/PDF), audio and video make the thumbnail request fail.
+            gsrsearch=f"{query} filetype:bitmap|drawing",
             gsrlimit=min(max(limit, 12), 50), **IMAGE_INFO, **continuation,
         )
         pages = response.get("query", {}).get("pages", [])
